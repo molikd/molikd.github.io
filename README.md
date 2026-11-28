@@ -1,6 +1,6 @@
-# david.molik.co
+# molik.bio
 
-The personal and research website of [David C. Molik](https://david.molik.co/), associate professor and department head of the Open Publishing Exchange at Kansas State University Libraries.
+The personal and research website of [David C. Molik](https://molik.bio/), associate professor and department head of the Open Publishing Exchange at Kansas State University Libraries.
 
 The site is a lightweight, accessible static website published through GitHub Pages. Scholarly works are maintained authoritatively in [ORCID](https://orcid.org/0000-0003-3192-6538); institutional information is maintained in [K-State Experts](https://experts.ksu.edu/david.molik).
 
