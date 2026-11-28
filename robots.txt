@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://david.molik.co/sitemap.xml
+Sitemap: https://molik.bio/sitemap.xml
